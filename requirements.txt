@@ -1,0 +1,10 @@
+# Core dependencies
+ollama>=0.1.0
+python-docx>=0.8.11
+pdf2image>=1.16.0
+Pillow>=9.0.0
+
+# API dependencies
+fastapi>=0.104.0
+uvicorn>=0.24.0
+python-multipart>=0.0.6
